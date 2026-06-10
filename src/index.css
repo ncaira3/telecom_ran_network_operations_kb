@@ -1,0 +1,16 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: #07101e;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #07101e; }
+::-webkit-scrollbar-thumb { background: #1d2d44; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #263a54; }
+
+button { font-family: inherit; }
